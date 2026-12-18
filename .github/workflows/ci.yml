@@ -1,7 +1,7 @@
 # This is a basic CI (Continuous Integration) workflow file that will perform
 # basic testing on the PHP and Dockerfile code that gets updated here.
 
-# Note that extra steps would be needed to test the bash and PowerShell code.
+ # Note that extra steps would be needed to test the bash and PowerShell code.
 
 # Tabs are not allowed in yaml.
 name: CI
@@ -33,7 +33,7 @@ jobs:
 
       - name: Check PHP Syntax
         run: |
-          find . -name "*.php" -exec php -l {} 
+          find . -name "*.php" -exec php -l {} \; 
 
       - name: Build Container
         run: |
