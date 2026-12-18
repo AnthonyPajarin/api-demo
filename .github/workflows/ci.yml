@@ -33,11 +33,7 @@ jobs:
 
       - name: Check PHP Syntax
         run: |
-          find . -name "*.php" -exec php -l {} \;
-      
-      - name: Let's divide by zero!
-        run: |
-          expr 1 / 0
+          find . -name "*.php" -exec php -l {} 
 
       - name: Build Container
         run: |
@@ -92,3 +88,7 @@ jobs:
             echo "No errors found";
             exit 0
           fi
+
+      - name: Display your name.
+        run: |
+          echo "My name is Anthony Pajarin."
